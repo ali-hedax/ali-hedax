@@ -29,9 +29,8 @@ A service manager can see which cars are waiting for parts and how much work eac
 </div>
 
 <p align="center">
-  <img src="assets/manage-queue.png" width="78%" alt="Manage work queue with next actions and overdue repairs">
-  <img src="assets/manage-technician.png" width="18%" alt="Technician job card on a phone">
-  <br><sub>Workshop queue and mobile job card · صف کار و کارت تکنسین با داده‌های آزمایشی</sub>
+  <img src="assets/manage-control-room-2026-11.jpg" width="100%" alt="Manage service dashboard with workshop map, repair stages, average stay and overdue jobs">
+  <br><sub>Service dashboard and workshop map · اتاق کنترل مدیر خدمات و نقشهٔ تعمیرگاه · داده‌های آزمایشی</sub>
 </p>
 
 <details>
@@ -42,12 +41,15 @@ The new station board lists jobs and vehicles by station. The warehouse view use
 <p dir="rtl">در تابلوی جدید، تعداد خودروها و کارهای هر جایگاه کنار برنامه دیده می‌شود. انبار کسری و ضایعات را از روی رسید کالا نشان می‌دهد و گزارش اجرت فقط ردیف‌های نهایی را جمع می‌زند.</p>
 
 <p align="center">
-  <img src="assets/manage-control-room-2026-11.jpg" width="72%" alt="Service manager dashboard with synthetic data">
-  <img src="assets/manage-mobile-2026-11.jpg" width="23%" alt="Mobile dashboard with synthetic data">
-  <br>
-  <img src="assets/manage-case-folder-2026-11.jpg" width="48%" alt="Demo vehicle case">
-  <img src="assets/manage-login-2026-11.jpg" width="48%" alt="Manage sign-in">
-  <br><sub>Earlier demo screens · نماهای پیشین با اطلاعات ساختگی</sub>
+  <img src="assets/manage-case-folder-2026-11.jpg" width="72%" alt="Vehicle case and repair stages">
+  <img src="assets/manage-mobile-2026-11.jpg" width="25%" alt="Service dashboard on mobile">
+  <br><sub>Vehicle case and mobile dashboard · پروندهٔ خودرو و داشبورد موبایل</sub>
+</p>
+
+<p align="center">
+  <img src="assets/manage-queue.png" width="78%" alt="Manage work queue with next actions and overdue repairs">
+  <img src="assets/manage-technician.png" width="18%" alt="Technician job card on a phone">
+  <br><sub>Workshop queue and mobile job card · صف کار و کارت تکنسین با داده‌های آزمایشی</sub>
 </p>
 
 </details>
