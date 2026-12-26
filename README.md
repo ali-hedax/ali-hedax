@@ -1,109 +1,115 @@
 <p align="center">
-  <img src="assets/hedax-banner-2026-11.jpg" alt="Ali Hedayatshodeh — Founder & CEO, HEDAX. Products: Manage by HEDAX and Source by HEDAX" width="100%">
+  <img src="assets/hedax-portfolio.svg" width="100%" alt="Ali Hedayatshodeh · Founder and CEO, HEDAX · Manage, Source and Pilot">
 </p>
-
-**HEDAX** builds practical software for the automotive and trade businesses it comes from. I founded it after more than twenty years in trade, sourcing, service management and executive roles across automotive, oil & gas and general trading. Each product starts from a real operational problem and is used by the people who have it.
-
-<br>
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/manage-logo-dark.png">
-    <img src="assets/manage-logo.png" alt="Manage by HEDAX" height="44">
-  </picture>
-</p>
-
-**Dealership operations platform: every vehicle, one clear path.**
-Manage tracks each car in a dealership workshop from intake to delivery. Every role works in its own workspace, and the service manager sees where work is stuck.
 
 <p align="center">
-  <img src="assets/manage-control-room-2026-11.jpg" alt="Manage by HEDAX: service manager control room with workshop KPIs, a live workshop map and case flow by stage" width="72%">
-  &nbsp;
-  <img src="assets/manage-mobile-2026-11.jpg" alt="Manage by HEDAX control room on a phone" width="23%">
-</p>
-<p align="center">
-  <img src="assets/manage-case-folder-2026-11.jpg" alt="Manage by HEDAX: vehicle case folder with the six-step guided workflow" width="47%">
-  <img src="assets/manage-login-2026-11.jpg" alt="Manage by HEDAX: staff sign-in page" width="47%">
-  <br>
-  <sub>Control room, vehicle case folder and staff sign-in. Inside screens use the synthetic demo dealership; no real customer data.</sub>
+  <a href="#manage">Manage</a>　·　<a href="#source">Source</a>　·　<a href="#pilot">Pilot</a>　·　<a href="https://github.com/ali-hedax/brand-guide-hedax">Brand guide / راهنمای برند</a>
 </p>
 
-- **Guided case path:** intake, assessment, repair plan, repair, quality control, completion and delivery.
-- **Control room** for the service manager: vehicles in the workshop, average stay, overdue work, open alerts, a live workshop map and the case flow by stage.
-- **Parts and stock:** one parts list per vehicle, reservations against the daily stock report, market purchases and returns.
-- **Role-based workspaces:** accident experts, parts, station technicians, service manager and system administration.
-- Persian, right-to-left · PIN sign-in for staff, authenticator app for administrators · installable on phones.
-
-**Status:** the accident-repair module is in daily use at an Iran Khodro dealership.
-[managebyhedax.ir](https://managebyhedax.ir) (staff sign-in) · [repository](https://github.com/ali-hedax/manage-dealership-platform)
-
-<br>
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/source-logo-dark.png">
-    <img src="assets/source-logo.png" alt="Source by HEDAX" height="44">
-  </picture>
-</p>
-
-**Auto parts store and custom sourcing.**
-An online store for parts in stock, joined to a sourcing service for anything that is not: customers ask for any part for any brand and follow the request through quotation and fulfilment.
-
-<p align="center">
-  <img src="assets/source-home-2026-11.jpg" alt="Source by HEDAX: Persian storefront home page" width="72%">
-  &nbsp;
-  <img src="assets/source-mobile-2026-11.jpg" alt="Source by HEDAX on a phone: part search and vehicle finder" width="23%">
-</p>
-<p align="center">
-  <img src="assets/source-catalog-2026-11.jpg" alt="Source by HEDAX: parts catalog with vehicle, brand and part-type filters" width="74%">
-  <br>
-  <sub>Live storefront at sourcebyhedax.ir: home page, phone layout and parts catalog.</sub>
-</p>
-
-- **Catalog and search:** search by part name or part number; filter by vehicle, brand, category, part type, condition and origin.
-- **Vehicle finder:** start from the car and see compatible parts.
-- **Custom sourcing requests** with versioned quotations; prices in IRR, with AED reference pricing.
-- **Hexi**, the store assistant, answers from the live catalog.
-- Persian and English · staff two-factor sign-in · audit history.
-
-**Status:** pre-launch. The public site is online; customer SMS sign-in and online payment are not connected yet.
-[sourcebyhedax.ir](https://sourcebyhedax.ir/fa) · [repository](https://github.com/ali-hedax/source-auto-parts-platform)
-
-<br>
-
-## How the products are built
-
-| | |
-| --- | --- |
-| Web and apps | Next.js, React, TypeScript; Persian-first right-to-left interfaces |
-| Services | NestJS, PostgreSQL, Redis, background workers |
-| Assistant | Catalog-grounded AI assistant with spend and request limits |
-| Operations | Docker, Caddy, ArvanCloud; automated tests and CI on every change |
-| Security | Role-based access enforced on the server, two-factor sign-in, audit log |
-
-## Repositories
-
-| Repository | Contents |
-| --- | --- |
-| [manage-dealership-platform](https://github.com/ali-hedax/manage-dealership-platform) | Manage by HEDAX: web app, API and documentation |
-| [source-auto-parts-platform](https://github.com/ali-hedax/source-auto-parts-platform) | Source by HEDAX: storefront, administration, API and workers |
-| [brand-guide-hedax](https://github.com/ali-hedax/brand-guide-hedax) | HEDAX visual and verbal identity |
-
-## HEDAX
-
-**Pioneering Intelligence & Trade.** Smart trade and supply-chain solutions, based in Dubai.
+I’m **Ali Hedayatshodeh**, founder of HEDAX. After more than twenty years in trade, sourcing and service management, I build software around questions I’ve had to answer at work. What’s holding up a repair? Where can we find the right part? What needs my attention today?
 
 <div dir="rtl">
 
-### به فارسی
-
-علی هدایت‌شده، بنیان‌گذار و مدیرعامل هداکس. با بیش از بیست سال تجربه در بازرگانی، تأمین، مدیریت خدمات و مدیریت اجرایی، نرم‌افزارهایی می‌سازم که کار واقعی کسب‌وکارهای خودرویی و بازرگانی را ساده‌تر می‌کنند.
-
-- **Manage by HEDAX** ([managebyhedax.ir](https://managebyhedax.ir)): سامانهٔ یکپارچهٔ مدیریت عملیات نمایندگی‌های خودرو. هر خودرو، یک مسیر روشن؛ از پذیرش تا تحویل.
-- **Source by HEDAX** ([sourcebyhedax.ir](https://sourcebyhedax.ir/fa)): فروشگاه قطعات خودرو و تأمین سفارشی، فارسی و انگلیسی.
+من **علی هدایت‌شده**، بنیان‌گذار و مدیرعامل هداکس هستم. بیش از بیست سال در بازرگانی، تأمین و مدیریت خدمات کار کرده‌ام. سه محصول هداکس از دل سؤال‌های روزمره‌ام شکل گرفته‌اند. تعمیر خودرو کجا گیر کرده؟ قطعهٔ درست را از کجا پیدا کنیم؟ امروز کدام کار به پیگیری من نیاز دارد؟
 
 </div>
 
-## Contact
+## Manage
 
-hedayatshodehali@gmail.com
+**Dealership operations**  ·  [Staff sign-in](https://managebyhedax.ir/)
+
+A service manager can see which cars are waiting for parts and how much work each station has. Technicians update jobs from their phones. When a shipment arrives, the parts team can trace a warehouse receipt back to the vehicles waiting for it.
+
+<div dir="rtl">
+
+**منیج | مدیریت عملیات نمایندگی**
+
+مدیر خدمات می‌بیند هر خودرو در کدام مرحله مانده و هر جایگاه چند کار در صف دارد. تکنسین وضعیت کار را با گوشی ثبت می‌کند. وقتی بار می‌رسد، مسئول قطعات از روی رسید انبار می‌بیند کدام خودروها منتظر هر قطعه‌اند.
+
+</div>
+
+<p align="center">
+  <img src="assets/manage-queue.png" width="78%" alt="Manage work queue with next actions and overdue repairs">
+  <img src="assets/manage-technician.png" width="18%" alt="Technician job card on a phone">
+  <br><sub>Workshop queue and mobile job card · صف کار و کارت تکنسین با داده‌های آزمایشی</sub>
+</p>
+
+<details>
+<summary>December 2026 update &amp; gallery · تازه‌های ۵ دی ۱۴۰۵ و تصاویر بیشتر</summary>
+
+The new station board lists jobs and vehicles by station. The warehouse view uses goods receipts to flag shortages and damaged items. Labour reports count finalized entries only.
+
+<p dir="rtl">در تابلوی جدید، تعداد خودروها و کارهای هر جایگاه کنار برنامه دیده می‌شود. انبار کسری و ضایعات را از روی رسید کالا نشان می‌دهد و گزارش اجرت فقط ردیف‌های نهایی را جمع می‌زند.</p>
+
+<p align="center">
+  <img src="assets/manage-control-room-2026-11.jpg" width="72%" alt="Service manager dashboard with synthetic data">
+  <img src="assets/manage-mobile-2026-11.jpg" width="23%" alt="Mobile dashboard with synthetic data">
+  <br>
+  <img src="assets/manage-case-folder-2026-11.jpg" width="48%" alt="Demo vehicle case">
+  <img src="assets/manage-login-2026-11.jpg" width="48%" alt="Manage sign-in">
+  <br><sub>Earlier demo screens · نماهای پیشین با اطلاعات ساختگی</sub>
+</p>
+
+</details>
+
+## Source
+
+**Auto parts and custom sourcing**  ·  [Storefront / فروشگاه](https://sourcebyhedax.ir/fa)
+
+Start with a vehicle, a part name or a part number. If the catalog doesn’t have what you need, you can request a quote and follow the sourcing process in Persian or English.
+
+<div dir="rtl">
+
+**سورس | فروش و تأمین قطعات خودرو**
+
+با انتخاب خودرو، نام قطعه یا شمارهٔ فنی جست‌وجو کنید. اگر قطعه در کاتالوگ موجود نبود، می‌توانید درخواست تأمین ثبت و پیشنهاد قیمت را پیگیری کنید. فروشگاه به فارسی و انگلیسی در دسترس است.
+
+</div>
+
+<p align="center">
+  <img src="assets/source-home-2026-11.jpg" width="75%" alt="Source storefront in Persian">
+  <img src="assets/source-mobile-2026-11.jpg" width="21%" alt="Part search and vehicle selection on mobile">
+  <br><sub>Storefront on desktop and mobile · فروشگاه در رایانه و موبایل</sub>
+</p>
+
+<details>
+<summary>Parts catalog · کاتالوگ قطعات</summary>
+
+![Source catalog with vehicle and part filters](assets/source-catalog-2026-11.jpg)
+
+</details>
+
+## Pilot
+
+**Management workspace and content studio**  ·  [Private sign-in](https://pilot.hedax.ir/)
+
+I use Pilot to review service health and prepare articles for Source Magazine. The studio takes a topic from the parts catalog to a draft I can edit and approve before publication.
+
+<div dir="rtl">
+
+**پایلوت | میزکار مدیر و استودیوی محتوا**
+
+در پایلوت وضعیت سرویس‌ها را بررسی می‌کنم و برای مجلهٔ سورس مقاله آماده می‌کنم. می‌توانم از میان قطعات موجود موضوعی انتخاب کنم، پیش‌نویس را بخوانم و بعد از ویرایش، دربارهٔ انتشارش تصمیم بگیرم.
+
+</div>
+
+<p align="center">
+  <img src="assets/pilot-office.webp" width="100%" alt="Pilot’s illustrated HEDAX office with a team around a map table">
+  <br><sub>The HEDAX office scene in Pilot · نمای دفتر هداکس در پایلوت</sub>
+</p>
+
+<details>
+<summary>Inside the office · ورودی دفتر و استودیو</summary>
+
+<p align="center">
+  <img src="assets/pilot-entrance.webp" width="46%" alt="Pilot office entrance">
+  <img src="assets/pilot-studio.webp" width="52%" alt="Artwork from the Pilot studio">
+</p>
+
+</details>
+
+---
+
+<p align="center">
+  <strong>HEDAX</strong>　·　<a href="https://github.com/ali-hedax/brand-guide-hedax/blob/main/README.en.md">Brand guide</a>　·　<a href="https://github.com/ali-hedax/brand-guide-hedax">راهنمای برند</a>　·　<a href="mailto:hedayatshodehali@gmail.com">Contact / تماس</a>
+</p>
