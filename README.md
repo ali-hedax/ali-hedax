@@ -10,7 +10,7 @@ I’m **Ali Hedayatshodeh**, founder of HEDAX. After more than twenty years in t
 
 <div dir="rtl">
 
-من **علی هدایت‌شده**، بنیان‌گذار و مدیرعامل هداکس هستم. بیش از بیست سال در بازرگانی، تأمین و مدیریت خدمات کار کرده‌ام. سه محصول هداکس از دل سؤال‌های روزمره‌ام شکل گرفته‌اند. تعمیر خودرو کجا گیر کرده؟ قطعهٔ درست را از کجا پیدا کنیم؟ امروز کدام کار به پیگیری من نیاز دارد؟
+من **علی هدایت‌شده**، بنیان‌گذار و مدیرعامل هداکس هستم. بیش از بیست سال در بازرگانی، تأمین قطعات و مدیریت خدمات فعالیت کرده‌ام. سه محصول هداکس را برای پاسخ به پرسش‌هایی ساخته‌ام که هر روز در کارم با آن‌ها روبه‌رو می‌شوم. چه چیزی تعمیر خودرو را به تأخیر انداخته؟ قطعهٔ مناسب را از کجا تأمین کنیم؟ امروز کدام کار به پیگیری من نیاز دارد؟
 
 </div>
 
@@ -24,7 +24,7 @@ A service manager can see which cars are waiting for parts and how much work eac
 
 **منیج | مدیریت عملیات نمایندگی**
 
-مدیر خدمات می‌بیند هر خودرو در کدام مرحله مانده و هر جایگاه چند کار در صف دارد. تکنسین وضعیت کار را با گوشی ثبت می‌کند. وقتی بار می‌رسد، مسئول قطعات از روی رسید انبار می‌بیند کدام خودروها منتظر هر قطعه‌اند.
+مدیر خدمات می‌تواند مرحلهٔ تعمیر هر خودرو و حجم کار هر جایگاه را بررسی کند. تکنسین با گوشی پیشرفت تعمیر را ثبت می‌کند و مسئول قطعات از روی رسید انبار تشخیص می‌دهد کدام خودروها منتظر قطعهٔ رسیده‌اند.
 
 </div>
 
@@ -46,7 +46,7 @@ A service manager can see which cars are waiting for parts and how much work eac
 
 The new station board lists jobs and vehicles by station. The warehouse view uses goods receipts to flag shortages and damaged items. Labour reports count finalized entries only.
 
-<p dir="rtl">در تابلوی جدید، تعداد خودروها و کارهای هر جایگاه کنار برنامه دیده می‌شود. انبار کسری و ضایعات را از روی رسید کالا نشان می‌دهد و گزارش اجرت فقط ردیف‌های نهایی را جمع می‌زند.</p>
+<p dir="rtl">تابلوی تقسیم کار، تعداد خودروها و کارهای هر جایگاه را کنار برنامهٔ آن نشان می‌دهد. انباردار می‌تواند کسری و ضایعات را از روی رسید کالا پیگیری کند. در گزارش اجرت، فقط ردیف‌های نهایی در جمع کل محاسبه می‌شوند.</p>
 
 <p align="center">
   <img src="assets/manage-waiting-board-preview-2026-12-26.png" width="100%" alt="Waiting room display design preview with masked plates, repair stages and estimated time remaining">
@@ -57,28 +57,31 @@ The new station board lists jobs and vehicles by station. The warehouse view use
 
 ## Source
 
-**Auto parts and custom sourcing**  ·  [Storefront / فروشگاه](https://sourcebyhedax.ir/fa)
+**Auto parts and custom sourcing** · [Storefront](https://sourcebyhedax.ir/fa) · [Parts catalog](https://sourcebyhedax.ir/fa/parts)
 
-Start with a vehicle, a part name or a part number. If the catalog doesn’t have what you need, you can request a quote and follow the sourcing process in Persian or English.
+Search by name or part number, or use a VIN to find parts for a specific vehicle. Each listing shows which models the part fits and whether it’s in stock. If you can’t find a part, send a sourcing request and review the quote with a specialist.
 
 <div dir="rtl">
 
 **سورس | فروش و تأمین قطعات خودرو**
 
-با انتخاب خودرو، نام قطعه یا شمارهٔ فنی جست‌وجو کنید. اگر قطعه در کاتالوگ موجود نبود، می‌توانید درخواست تأمین ثبت و پیشنهاد قیمت را پیگیری کنید. فروشگاه به فارسی و انگلیسی در دسترس است.
+برای پیدا کردن قطعه، نام یا شمارهٔ فنی آن را جست‌وجو کنید. اگر شمارهٔ فنی را نمی‌دانید، با شمارهٔ شاسی یا انتخاب مدل خودرو، قطعات سازگار را ببینید. در کاتالوگ، عکس هر قطعه کنار مشخصات و وضعیت موجودی آن آمده است. اگر قطعه را پیدا نکردید، درخواست تأمین ثبت کنید و پیش‌فاکتور را با کارشناس بررسی کنید.
+
+[فروشگاه سورس](https://sourcebyhedax.ir/fa) · [کاتالوگ قطعات](https://sourcebyhedax.ir/fa/parts) · [درخواست تأمین](https://sourcebyhedax.ir/fa/request-part) · [مجلهٔ سورس](https://sourcebyhedax.ir/fa/magazine)
 
 </div>
 
 <p align="center">
-  <img src="assets/source-home-2026-11.jpg" width="75%" alt="Source storefront in Persian">
-  <img src="assets/source-mobile-2026-11.jpg" width="21%" alt="Part search and vehicle selection on mobile">
-  <br><sub>Storefront on desktop and mobile · فروشگاه در رایانه و موبایل</sub>
+  <img src="assets/source-home-2026-12-27.jpg" width="76%" alt="Source storefront with search by part name, number or vehicle">
+  <img src="assets/source-mobile-2026-12-27.jpg" width="21%" alt="Source mobile search with VIN and vehicle selection">
 </p>
 
 <details>
-<summary>Parts catalog · کاتالوگ قطعات</summary>
+<summary>Parts catalog and filters · کاتالوگ قطعات و فیلترهای خودرو</summary>
 
-![Source catalog with vehicle and part filters](assets/source-catalog-2026-11.jpg)
+<p align="center">
+  <img src="assets/source-catalog-2026-12-27.jpg" width="100%" alt="Source catalog showing photos, part numbers, compatible vehicles and filters">
+</p>
 
 </details>
 
